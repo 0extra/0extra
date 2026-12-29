@@ -35,11 +35,3 @@
   <p><i>Monochrome. Melancholy. Quiet resilience.</i></p>
   <p>「運命に抗う」</p>
 </div>
-
-<br>
-
-<br>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=D4AF37&height=100&section=footer&text=Silence%20is%20golden&fontSize=20&fontColor=ffffff&animation=twinkling" alt="Footer" />
-</div>
